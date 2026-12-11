@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "types": ["node", "hotwired__turbo"],
+    "lib": ["dom"]
+  },
+  "include": [
+    "types.d.ts",
+    "src/main/javascript/**/*"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
